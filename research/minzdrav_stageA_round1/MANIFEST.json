@@ -1,0 +1,156 @@
+{
+  "package_name": "minzdrav_stageA_round1_minimal_bundle",
+  "created_date": "2026-10-07",
+  "checksum_algorithm": "SHA-256",
+  "manifest_hash_note": "MANIFEST.json is intentionally excluded from its own files list; its hash is recorded in the external sidecar.",
+  "role_copy_verification": {
+    "report_draft_v0.2.md": {
+      "sha256": "4e87a80d51bcb5a46398f25f39eaab2aff7b9f948456179ad63c5ca1ed489a89",
+      "role_copies": 5,
+      "byte_identical": true
+    },
+    "source_inventory.md": {
+      "sha256": "be7ab123a5c70a9fceceff5716ef13a1605889c87edda3f229bb6ef351ccf46e",
+      "role_copies": 5,
+      "byte_identical": true
+    },
+    "expert_prompt_round1.md": {
+      "sha256": "6fcb6441e0678a68965d5b6a8a60e208d4654ba4108e27e4b2ce58cc2e52a91b",
+      "role_copies": 5,
+      "byte_identical": true
+    }
+  },
+  "file_count_excluding_manifest": 26,
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 6553,
+      "sha256": "3088cfabef7c2daa294970a7d4cf8777077953c59d585eb298390065eeca06ad"
+    },
+    {
+      "path": "roles/01_normative/expert_prompt_round1.md",
+      "size_bytes": 14570,
+      "sha256": "6fcb6441e0678a68965d5b6a8a60e208d4654ba4108e27e4b2ce58cc2e52a91b"
+    },
+    {
+      "path": "roles/01_normative/report_draft_v0.2.md",
+      "size_bytes": 17971,
+      "sha256": "4e87a80d51bcb5a46398f25f39eaab2aff7b9f948456179ad63c5ca1ed489a89"
+    },
+    {
+      "path": "roles/01_normative/role_brief.md",
+      "size_bytes": 2208,
+      "sha256": "bea4cb4612a7bf8a3eb57c86333bf4e66e3895ae5a701c4c70d52d717d1368e4"
+    },
+    {
+      "path": "roles/01_normative/source_inventory.md",
+      "size_bytes": 13807,
+      "sha256": "be7ab123a5c70a9fceceff5716ef13a1605889c87edda3f229bb6ef351ccf46e"
+    },
+    {
+      "path": "roles/02_clinical/expert_prompt_round1.md",
+      "size_bytes": 14570,
+      "sha256": "6fcb6441e0678a68965d5b6a8a60e208d4654ba4108e27e4b2ce58cc2e52a91b"
+    },
+    {
+      "path": "roles/02_clinical/report_draft_v0.2.md",
+      "size_bytes": 17971,
+      "sha256": "4e87a80d51bcb5a46398f25f39eaab2aff7b9f948456179ad63c5ca1ed489a89"
+    },
+    {
+      "path": "roles/02_clinical/role_brief.md",
+      "size_bytes": 1910,
+      "sha256": "851b22c36f009417478e3ae57b8f89eb7b644a9fb56ea6e45cb9a191659b1485"
+    },
+    {
+      "path": "roles/02_clinical/source_inventory.md",
+      "size_bytes": 13807,
+      "sha256": "be7ab123a5c70a9fceceff5716ef13a1605889c87edda3f229bb6ef351ccf46e"
+    },
+    {
+      "path": "roles/03_data_quality/expert_prompt_round1.md",
+      "size_bytes": 14570,
+      "sha256": "6fcb6441e0678a68965d5b6a8a60e208d4654ba4108e27e4b2ce58cc2e52a91b"
+    },
+    {
+      "path": "roles/03_data_quality/report_draft_v0.2.md",
+      "size_bytes": 17971,
+      "sha256": "4e87a80d51bcb5a46398f25f39eaab2aff7b9f948456179ad63c5ca1ed489a89"
+    },
+    {
+      "path": "roles/03_data_quality/role_brief.md",
+      "size_bytes": 1948,
+      "sha256": "30519c00a3b04b74663a2df92da973c208cfd1b6f1f620f4e613877feca5295c"
+    },
+    {
+      "path": "roles/03_data_quality/source_inventory.md",
+      "size_bytes": 13807,
+      "sha256": "be7ab123a5c70a9fceceff5716ef13a1605889c87edda3f229bb6ef351ccf46e"
+    },
+    {
+      "path": "roles/04_organization_projects/expert_prompt_round1.md",
+      "size_bytes": 14570,
+      "sha256": "6fcb6441e0678a68965d5b6a8a60e208d4654ba4108e27e4b2ce58cc2e52a91b"
+    },
+    {
+      "path": "roles/04_organization_projects/report_draft_v0.2.md",
+      "size_bytes": 17971,
+      "sha256": "4e87a80d51bcb5a46398f25f39eaab2aff7b9f948456179ad63c5ca1ed489a89"
+    },
+    {
+      "path": "roles/04_organization_projects/role_brief.md",
+      "size_bytes": 2155,
+      "sha256": "3836bd7101e2843c97454295abad75f71d0b3a46cea24e56870a5931e31488c6"
+    },
+    {
+      "path": "roles/04_organization_projects/source_inventory.md",
+      "size_bytes": 13807,
+      "sha256": "be7ab123a5c70a9fceceff5716ef13a1605889c87edda3f229bb6ef351ccf46e"
+    },
+    {
+      "path": "roles/05_editorial/expert_prompt_round1.md",
+      "size_bytes": 14570,
+      "sha256": "6fcb6441e0678a68965d5b6a8a60e208d4654ba4108e27e4b2ce58cc2e52a91b"
+    },
+    {
+      "path": "roles/05_editorial/report_draft_v0.2.md",
+      "size_bytes": 17971,
+      "sha256": "4e87a80d51bcb5a46398f25f39eaab2aff7b9f948456179ad63c5ca1ed489a89"
+    },
+    {
+      "path": "roles/05_editorial/role_brief.md",
+      "size_bytes": 1832,
+      "sha256": "849b189fce62f698ac5f0eea57f19d18a166cce74cf90b15bbc877d291ba7115"
+    },
+    {
+      "path": "roles/05_editorial/source_inventory.md",
+      "size_bytes": 13807,
+      "sha256": "be7ab123a5c70a9fceceff5716ef13a1605889c87edda3f229bb6ef351ccf46e"
+    },
+    {
+      "path": "shared/expert_prompt_round1.md",
+      "size_bytes": 14570,
+      "sha256": "6fcb6441e0678a68965d5b6a8a60e208d4654ba4108e27e4b2ce58cc2e52a91b"
+    },
+    {
+      "path": "shared/limitations.md",
+      "size_bytes": 8236,
+      "sha256": "4cba7861c32e585303022b161070a23600137cd2ea43eb975283cef8d05aac06"
+    },
+    {
+      "path": "shared/report_draft_v0.2.md",
+      "size_bytes": 17971,
+      "sha256": "4e87a80d51bcb5a46398f25f39eaab2aff7b9f948456179ad63c5ca1ed489a89"
+    },
+    {
+      "path": "shared/source_and_data_audit.md",
+      "size_bytes": 32326,
+      "sha256": "b31931f3e4c96f759526261229917db114474bbe9d2d19f9140204edba0ee3b6"
+    },
+    {
+      "path": "shared/source_inventory.md",
+      "size_bytes": 13807,
+      "sha256": "be7ab123a5c70a9fceceff5716ef13a1605889c87edda3f229bb6ef351ccf46e"
+    }
+  ]
+}
