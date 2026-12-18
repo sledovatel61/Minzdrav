@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "source": "Aggregate plan/fact values printed in report table 1",
+  "years": [
+    2023,
+    2024,
+    2025
+  ],
+  "plan": [
+    16344,
+    16751,
+    23122
+  ],
+  "fact": [
+    19474,
+    18349,
+    26303
+  ],
+  "fact_over_plan_percent": [
+    "119,15%",
+    "109,54%",
+    "113,76%"
+  ],
+  "intended_print_width_mm": 160,
+  "figure_width_mm": 160.02,
+  "base_font_pt": 12,
+  "title_font_pt": 14,
+  "declared_font_family": "DejaVu Serif",
+  "times_new_roman_declared": false,
+  "font_files": {},
+  "pixels": [
+    1890,
+    1170
+  ],
+  "png_metadata": {},
+  "png_sha256": "87a3f7260fa5e0f6975bb38fe2dc711d3c93eab3d17c6c2d95cd89dbee04d339",
+  "visual_acceptance": "PENDING"
+}
