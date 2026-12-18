@@ -33,6 +33,8 @@
 | Аддендум А1 | `arena/bb4c7de4-minzdrav` | `7aed25cb8bc45c6d6282ed76e1e9ed546a22adc0` | 2026-12-18T06:45:46+00:00 | `research/expert_reviews/01_normative/addendum_round1.md` |
 | Аддендум А3 | `arena/9b4c31d7-minzdrav` | `8b8ebbca0e7346dd08265b271507d5a2b47809ed` | 2026-12-18T06:54:27+00:00 | `research/expert_reviews/03_data_quality/addendum_round1.md` |
 | Новый отчёт А4 (замена роли) | `arena/1a36673b-minzdrav` | `65944653ff64471e9766dc9c1f96ff1759f484a7` | 2026-12-18T06:38:08+00:00 | `research/expert_reviews/04_organization_projects/report.md` (локальная копия: `report_new_1a36673b.md`) |
-| Сверка доработок (оценка № 2, закрытие) | `arena/b1810866-minzdrav` | настоящий коммит | 2026-12-18 | `reviews/round1_closing_verification.md` |
+| Сверка доработок (оценка № 2, закрытие) | `arena/b1810866-minzdrav` | `821788f45781d5c7c08d1183016d1e67b223a767` | 2026-12-18 | `reviews/round1_closing_verification.md` |
+| Дополнение А4 (MANIFEST, № 50–57, ORG-07) | `arena/1a36673b-minzdrav` | `d6bca173d3c3e89779da948a33eb73b7aa2325ab` | 2026-12-18T07:22:06+00:00 | `research/expert_reviews/04_organization_projects/addendum_round1.md` (SHA-256 `265ef9e6…`) |
+| Проверка дополнения А4 (оценка № 3) | `arena/b1810866-minzdrav` | настоящий коммит | 2026-12-18 | `reviews/round1_a4_addendum_verification.md` |
 
 Все перечисленные локальные копии сверены побайтно с blob'ами указанных коммитов. Прежний отчёт А4 (ветка `arena/3b54f1be-minzdrav`, коммит `597116f3`) сохранён в рабочей копии и не перезаписан.
