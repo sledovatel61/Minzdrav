@@ -1,0 +1,475 @@
+{
+  "schema_version": 1,
+  "status": "INCOMPLETE_WORKING_DRAFT_NOT_FOR_SUBMISSION",
+  "ready_for_submission": false,
+  "general_acceptance": "REQUIRED_AND_NOT_PERFORMED",
+  "identity_fields_missing": [
+    "full_name",
+    "birth_date",
+    "position_exact",
+    "organization_legal_name",
+    "organization_addresses",
+    "settlement"
+  ],
+  "acceptance_fields_missing": [
+    "submission_date",
+    "work_experience_total",
+    "work_experience_specialty",
+    "education_summary",
+    "category_current",
+    "category_requested",
+    "category_assigned_date",
+    "previous_report_period",
+    "signing_rule_confirmed",
+    "regional_requirements_confirmed",
+    "normative_current_verified",
+    "program_2024_2025_checked",
+    "personal_actions_checked",
+    "publication_records_checked",
+    "clinical_requirements_confirmed",
+    "conclusion_form_available",
+    "layout_verified",
+    "anonymization_checked"
+  ],
+  "skipped_insertions": [
+    {
+      "position": 1,
+      "target": "### 1.2. Условия применимости периода 2023–2025 годов",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 1,
+      "target": "## Раздел 2. Краткая характеристика медицинской организации",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 2,
+      "target": "### 1.2. Условия применимости периода 2023–2025 годов",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 3,
+      "target": "### 1.2. Условия применимости периода 2023–2025 годов",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 4,
+      "target": "### 1.1. Назначение и нормативные ориентиры",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 5,
+      "target": "# Отчёт о профессиональной деятельности",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 6,
+      "target": "## Раздел 2. Краткая характеристика медицинской организации",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 7,
+      "target": "### 3.6. Клинические примеры и граница их использования",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 8,
+      "target": "### 3.5. Методы и виды исследований, упомянутые в исходной сводке",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 8,
+      "target": "### 4.1. Профессиональный рост и пределы персональных сведений",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 9,
+      "target": "### 4.2. Библиографические записи и пределы их использования",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 10,
+      "target": "### 4.3. Тематический контекст национальных проектов",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 11,
+      "target": "## Раздел 5. Заключение: выводы и предложения",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 12,
+      "target": "END",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 13,
+      "target": "### 3.1. Источник и сопоставимость данных",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 14,
+      "target": "### 3.3. Организация профилактической работы и внутреннего контроля",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 15,
+      "target": "### 4.2. Библиографические записи и пределы их использования",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 16,
+      "target": "## Содержание",
+      "reason": "TOC and pagination are generated separately and require visual verification"
+    },
+    {
+      "position": 17,
+      "target": "## Раздел 2. Краткая характеристика медицинской организации",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 18,
+      "target": "### 3.4. Личная управленческая деятельность и пределы атрибуции",
+      "reason": "empty optional insertion"
+    }
+  ],
+  "warnings": [
+    "Raster font is not verified as Times New Roman: image_1",
+    "PDF font is not Times New Roman"
+  ],
+  "network_used": false,
+  "inputs_unchanged": true,
+  "input_sha256_before": {
+    "report": "812fd1480eefea825ee985e56f2154834a840d7778faf768c67107afb4af8df7",
+    "fields": "229fe3ef1a47809f384def091a238ff842e7a610df8012e50b7b9f39ce461929",
+    "image_1": "87a3f7260fa5e0f6975bb38fe2dc711d3c93eab3d17c6c2d95cd89dbee04d339",
+    "image_1_sidecar": "bb9b18d946f1f5a06ca33237207bc546b9b18b32a8acf2afc4183921d2f18cf8"
+  },
+  "input_sha256_after": {
+    "report": "812fd1480eefea825ee985e56f2154834a840d7778faf768c67107afb4af8df7",
+    "fields": "229fe3ef1a47809f384def091a238ff842e7a610df8012e50b7b9f39ce461929",
+    "image_1": "87a3f7260fa5e0f6975bb38fe2dc711d3c93eab3d17c6c2d95cd89dbee04d339",
+    "image_1_sidecar": "bb9b18d946f1f5a06ca33237207bc546b9b18b32a8acf2afc4183921d2f18cf8"
+  },
+  "font": {
+    "family": "DejaVuSerif",
+    "regular": "DejaVuSerif",
+    "bold": "DejaVuSerif-Bold",
+    "italic": "DejaVuSerif-Italic",
+    "bold_italic": "DejaVuSerif-BoldItalic",
+    "times_new_roman": false,
+    "files": {
+      "regular": "DejaVuSerif.ttf",
+      "bold": "DejaVuSerif-Bold.ttf",
+      "italic": "DejaVuSerif-Italic.ttf",
+      "bold_italic": "DejaVuSerif-BoldItalic.ttf"
+    }
+  },
+  "raster_images": [
+    {
+      "image": "image_1",
+      "output_name": "image_1.png",
+      "output_sha256": "87a3f7260fa5e0f6975bb38fe2dc711d3c93eab3d17c6c2d95cd89dbee04d339",
+      "pixels": [
+        1890,
+        1170
+      ],
+      "input_metadata": {},
+      "output_metadata": {},
+      "metadata_scrubbed": true,
+      "declared_font_family": "DejaVu Serif",
+      "times_new_roman_declared": false,
+      "font_declaration_not_visual_proof": true,
+      "visual_acceptance": "PENDING"
+    }
+  ],
+  "docx": {
+    "paragraphs": 106,
+    "tables": 4,
+    "inline_images": 1,
+    "sections": [
+      {
+        "width_mm": 210.01,
+        "height_mm": 297.0,
+        "left_mm": 30.0,
+        "right_mm": 20.0,
+        "top_mm": 20.0,
+        "bottom_mm": 20.0
+      }
+    ],
+    "author": "",
+    "last_modified_by": "",
+    "metadata_scrubbed": true,
+    "times_new_roman_declared": true,
+    "body_style": {
+      "font_name": "Times New Roman",
+      "font_size_pt": 14.0,
+      "line_spacing": 1.5,
+      "first_line_indent_mm": 12.51
+    },
+    "toc_field_present": true,
+    "page_number_field_present": true,
+    "update_fields_on_open": true,
+    "pagination_verified": false,
+    "toc_field_update_required": true
+  },
+  "pdf": {
+    "pages": 29,
+    "blank_pages": [],
+    "out_of_media_box": [],
+    "body_footer_overlap_candidates": [],
+    "page_sizes": [
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ]
+    ],
+    "font_resources": [
+      "AAAAAA+DejaVuSerif",
+      "AAAAAA+DejaVuSerif-Bold",
+      "AAAAAA+DejaVuSerif-Italic",
+      "Helvetica"
+    ],
+    "fonts_used": [
+      "DejaVuSerif",
+      "DejaVuSerif-Bold",
+      "DejaVuSerif-Italic"
+    ],
+    "images": 1,
+    "rendered_pages": 29,
+    "render_scale": 2,
+    "contact_sheets": 8,
+    "metadata": {
+      "format": "PDF 1.4",
+      "title": "",
+      "author": "",
+      "subject": "",
+      "keywords": "",
+      "creator": "",
+      "producer": "",
+      "creationDate": "",
+      "modDate": "",
+      "trapped": "",
+      "encryption": null
+    },
+    "xml_metadata_present": false,
+    "toc_entries": [
+      [
+        1,
+        "Раздел 1. Общие сведения и условия представления",
+        3
+      ],
+      [
+        2,
+        "1.1. Назначение и нормативные ориентиры",
+        3
+      ],
+      [
+        2,
+        "1.2. Условия применимости периода 2023–2025 годов",
+        4
+      ],
+      [
+        1,
+        "Раздел 2. Краткая характеристика медицинской организации",
+        6
+      ],
+      [
+        1,
+        "Раздел 3. Сводные показатели и организация деятельности за 2023–2025 годы",
+        8
+      ],
+      [
+        2,
+        "3.1. Источник и сопоставимость данных",
+        8
+      ],
+      [
+        2,
+        "3.2. Анализ показателей за период",
+        14
+      ],
+      [
+        2,
+        "3.3. Организация профилактической работы и внутреннего контроля",
+        18
+      ],
+      [
+        2,
+        "3.4. Личная управленческая деятельность и пределы атрибуции",
+        20
+      ],
+      [
+        2,
+        "3.5. Методы и виды исследований, упомянутые в исходной сводке",
+        21
+      ],
+      [
+        2,
+        "3.6. Клинические примеры и граница их использования",
+        21
+      ],
+      [
+        1,
+        "Раздел 4. Профессиональный рост и научно-методическая работа",
+        22
+      ],
+      [
+        2,
+        "4.1. Профессиональный рост и пределы персональных сведений",
+        22
+      ],
+      [
+        2,
+        "4.2. Библиографические записи и пределы их использования",
+        22
+      ],
+      [
+        2,
+        "4.3. Тематический контекст национальных проектов",
+        24
+      ],
+      [
+        1,
+        "Раздел 5. Заключение: выводы и предложения",
+        25
+      ],
+      [
+        2,
+        "Выводы по работе организации за 2023–2025 годы",
+        25
+      ],
+      [
+        2,
+        "Предложения по совершенствованию деятельности",
+        26
+      ]
+    ],
+    "toc_targets_missing": []
+  },
+  "pdf_required_text_missing": [],
+  "pdf_page_count_within_25_30_target": true,
+  "visual_review_status": "PENDING_HUMAN_REVIEW_OF_EVERY_RENDERED_PAGE",
+  "outputs": {
+    "docx": {
+      "name": "report_working.docx",
+      "sha256": "91275c61d97ee4304ab4da988600d7dd8b77730bf2a1c3dcca53ff7ab94594c6"
+    },
+    "pdf": {
+      "name": "report_working.pdf",
+      "sha256": "43dc78fe2d5a6351c602b4eb1f2cf20f725a13551ab7093f8af2467f0c9fc23e"
+    }
+  }
+}
