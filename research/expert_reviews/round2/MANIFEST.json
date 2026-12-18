@@ -1,0 +1,73 @@
+{
+  "package": "minzdrav_round2",
+  "created_utc": "2026-12-18",
+  "frozen_revision": {
+    "branch": "arena/b1810866-minzdrav",
+    "commit": "23bb16a82bb6ffc28dbf4165f4f61255ec7fe6bd",
+    "path": "draft/report_v0.3.1.md",
+    "sha256": "301653228acc3d2700dd7f800b907d49d536a7f57b8a9fb18d46d89aa347c4e4"
+  },
+  "scope": "expert-visible package files only; operator prompts in prompts/ are delivered separately and not hashed here",
+  "files": [
+    {
+      "path": "report_v0.3.1.md",
+      "bytes": 48446,
+      "sha256": "301653228acc3d2700dd7f800b907d49d536a7f57b8a9fb18d46d89aa347c4e4"
+    },
+    {
+      "path": "source_tables_1-9.md",
+      "bytes": 9860,
+      "sha256": "aa7fb1d4c3262d00ea85a24e88274bb0fc38514771389da08d191d09df2bef14"
+    },
+    {
+      "path": "sources_registry.md",
+      "bytes": 5362,
+      "sha256": "45b27575b018b3af36e23af1349c8612177e2aaae83379fe64e35b2a3e49b293"
+    },
+    {
+      "path": "plan_and_requirements_excerpts.md",
+      "bytes": 12726,
+      "sha256": "ca2d151d417489cd4521bb3e37c24a0738f4a75d5826ad63eb3854e5631fd249"
+    },
+    {
+      "path": "normative_sources.md",
+      "bytes": 7142,
+      "sha256": "8606685a8a4537e9d2cc25b186b98afd42b6a3e71a304d4b0299635f563b71a5"
+    },
+    {
+      "path": "package_limits.md",
+      "bytes": 4695,
+      "sha256": "98014ab53ef1935b8bb1c15f497811208a770b13ffa7c532af20918e55eac7f9"
+    },
+    {
+      "path": "common_prompt.md",
+      "bytes": 6830,
+      "sha256": "f2944c8302aa7a51151bd1e084c76ac46f44af219d6881912c3bfaafc9a6091a"
+    },
+    {
+      "path": "role_card_A1.md",
+      "bytes": 1891,
+      "sha256": "e163a23023728caa74765f875795cf3c5510e7159f245a761601a982328957ac"
+    },
+    {
+      "path": "role_card_A2.md",
+      "bytes": 2010,
+      "sha256": "43728829f9132efd1c876d2aae2a41ebb89a0b3a18e3673e97f75af8554ccb4b"
+    },
+    {
+      "path": "role_card_A3.md",
+      "bytes": 1841,
+      "sha256": "d8cedb30c18d645542a31824ccffa36466606a3372c2e4f54c41ae3994bf7521"
+    },
+    {
+      "path": "role_card_A4.md",
+      "bytes": 1934,
+      "sha256": "fd4c58408444623257eccee03f8a35d9b32fd0c8dffa4a99ec9deafb1e0a9938"
+    },
+    {
+      "path": "role_card_A5.md",
+      "bytes": 1952,
+      "sha256": "2f36f56c1e8e0edf63f8722cc4f597063e14f2ee2e081f66cf7dd6b6d71bd364"
+    }
+  ]
+}
