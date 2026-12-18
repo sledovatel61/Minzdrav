@@ -49,7 +49,7 @@ from reportlab.platypus import (
 from reportlab.platypus.tableofcontents import TableOfContents
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_REPORT = REPO_ROOT / "draft" / "report_v0.5.md"
+DEFAULT_REPORT = REPO_ROOT / "draft" / "report_v0.5.1.md"
 DEFAULT_FIELDS = Path(__file__).resolve().parent / "fields_template.json"
 PAGE_WIDTH, PAGE_HEIGHT = A4
 LEFT = 30 * mm
@@ -59,7 +59,7 @@ BOTTOM = 20 * mm
 USABLE_WIDTH = PAGE_WIDTH - LEFT - RIGHT
 BODY_SIZE = 14
 TABLE_SIZE = 12
-STATUS_TEXT = "РАБОЧИЙ ЧЕРНОВИК — НЕ ДЛЯ ПОДАЧИ"
+STATUS_TEXT = "РАБОЧИЙ МАКЕТ — НЕ ДЛЯ ПОДАЧИ"
 
 
 def sha256(path: Path) -> str:
@@ -99,6 +99,11 @@ def load_fields(path: Path) -> dict:
                          block.get("append_at_end", False) is True))
             if modes != 1:
                 raise ValueError(f"Position {item.get('position')} needs exactly one insertion anchor")
+            if item.get("position") == 16:
+                if block.get("layout_only") is not True or block.get("after_heading") != "POST_LAYOUT_DOCX_TOC_CHECK":
+                    raise ValueError("Position 16 must be a layout-only check, not a report-body insertion")
+            elif block.get("layout_only") is True:
+                raise ValueError(f"Only position 16 may be layout-only; found at {item.get('position')}")
     return data
 
 
@@ -162,7 +167,14 @@ def merge_fields(markdown: str, fields: dict) -> tuple[str, list[dict]]:
             base = {"position": position,
                     "target": after or before or ("END" if append else "")}
             if position == 16:
-                skipped.append({**base, "reason": "TOC and pagination are generated separately and require visual verification"})
+                if include and not text:
+                    raise ValueError("Position 16 layout check is included but its test marker is empty")
+                if text and not include:
+                    raise ValueError("Position 16 layout marker is present while include is false")
+                skipped.append({**base,
+                                "layout_only": True,
+                                "reason": "post-layout DOCX/TOC/pagination check; no report-body insertion",
+                                "test_marker_recorded": text if include else None})
                 continue
             if not append and (after or before) not in lines:
                 skipped.append({**base, "reason": "target heading not found"})
@@ -338,7 +350,7 @@ def make_styles(font: dict) -> dict:
         options = {**common, **overrides}
         return ParagraphStyle(name, **options)
 
-    table_common = dict(fontSize=TABLE_SIZE, leading=TABLE_SIZE * 1.5,
+    table_common = dict(fontSize=TABLE_SIZE, leading=TABLE_SIZE * 1.25,
                         firstLineIndent=0)
     return {
         "Title": style("Title", fontName=font["bold"], alignment=TA_CENTER, spaceAfter=14),
@@ -386,8 +398,8 @@ def table_widths(rows: list[list[str]]) -> list[float]:
     ratios = {
         1: [0.36, 0.2133, 0.2133, 0.2134],
         2: [0.22, 0.27, 0.51],
-        3: [0.09, 0.14, 0.20, 0.57],
-        4: [0.06, 0.46, 0.48],
+        3: [0.08, 0.18, 0.17, 0.55],
+        4: [0.055, 0.405, 0.54],
     }.get(table_number)
     if not ratios or len(ratios) != count:
         ratios = [1 / count] * count
@@ -419,10 +431,6 @@ def make_table(rows: list[list[str]], styles: dict, font: dict) -> Table:
                 style = styles["TableCenter"] if c in (0, 1) else styles["TableCell"]
             else:
                 style = styles["TableCenter"] if c == 0 else styles["TableCell"]
-            if table_number == 4:
-                style = copy.copy(style)
-                style.fontSize = 11
-                style.leading = 13
             converted.append(Paragraph(inline_markup(cell), style))
         data.append(converted)
     table = Table(data, colWidths=widths, repeatRows=1,
@@ -688,8 +696,12 @@ def configure_docx_styles(doc: Document):
         style.font.size = Pt(size)
         style.font.bold = bold
         style.paragraph_format.alignment = alignment
-        style.paragraph_format.line_spacing = 1.5
-        style.paragraph_format.space_after = Pt(6)
+        if name.startswith("Table "):
+            style.paragraph_format.line_spacing = 1.15
+            style.paragraph_format.space_after = Pt(0)
+        else:
+            style.paragraph_format.line_spacing = 1.5
+            style.paragraph_format.space_after = Pt(6)
         if name == "Report Body":
             style.paragraph_format.first_line_indent = Cm(1.25)
         else:

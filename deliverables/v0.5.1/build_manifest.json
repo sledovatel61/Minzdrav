@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "status": "INCOMPLETE_WORKING_DRAFT_NOT_FOR_SUBMISSION",
+  "ready_for_submission": false,
+  "general_acceptance": "REQUIRED_AND_NOT_PERFORMED",
+  "identity_fields_missing": [
+    "full_name",
+    "birth_date",
+    "position_exact",
+    "organization_legal_name",
+    "organization_addresses",
+    "settlement"
+  ],
+  "acceptance_fields_missing": [
+    "submission_date",
+    "work_experience_total",
+    "work_experience_specialty",
+    "education_summary",
+    "category_current",
+    "category_requested",
+    "category_assigned_date",
+    "previous_report_period",
+    "signing_rule_confirmed",
+    "regional_requirements_confirmed",
+    "normative_current_verified",
+    "program_2024_2025_checked",
+    "personal_actions_checked",
+    "publication_records_checked",
+    "clinical_requirements_confirmed",
+    "conclusion_form_available",
+    "layout_verified",
+    "anonymization_checked"
+  ],
+  "skipped_insertions": [
+    {
+      "position": 1,
+      "target": "### 1.1. Профессиональная характеристика",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 1,
+      "target": "### 2.2. Структура и обслуживаемое население",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 2,
+      "target": "### 1.1. Профессиональная характеристика",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 3,
+      "target": "### 1.1. Профессиональная характеристика",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 4,
+      "target": "### 1.2. Нормативные и методические ориентиры",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 5,
+      "target": "# Отчёт о профессиональной деятельности",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 6,
+      "target": "### 2.3. Организационная и цифровая среда",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 7,
+      "target": "### 3.5. Методы и виды исследований в деятельности организации",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 8,
+      "target": "### 3.5. Методы и виды исследований в деятельности организации",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 8,
+      "target": "## Раздел 4. Профессиональный рост и научно-методическая работа",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 9,
+      "target": "### 4.1. Научно-методическая работа и публикации",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 10,
+      "target": "### 4.2. Национальные проекты и направления деятельности",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 11,
+      "target": "### 4.2. Национальные проекты и направления деятельности",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 12,
+      "target": "END",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 13,
+      "target": "### 3.1. Источник и сопоставимость данных",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 14,
+      "target": "### 3.3. Организация профилактической работы и внутреннего контроля",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 15,
+      "target": "### 4.1. Научно-методическая работа и публикации",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 16,
+      "target": "POST_LAYOUT_DOCX_TOC_CHECK",
+      "layout_only": true,
+      "reason": "post-layout DOCX/TOC/pagination check; no report-body insertion",
+      "test_marker_recorded": null
+    },
+    {
+      "position": 17,
+      "target": "### 2.2. Структура и обслуживаемое население",
+      "reason": "empty optional insertion"
+    },
+    {
+      "position": 18,
+      "target": "### 3.4. Управление организацией и личный вклад",
+      "reason": "empty optional insertion"
+    }
+  ],
+  "warnings": [
+    "Raster font is not verified as Times New Roman: image_1",
+    "PDF font is not Times New Roman"
+  ],
+  "network_used": false,
+  "inputs_unchanged": true,
+  "input_sha256_before": {
+    "report": "eca76f2b8a217c6c6b28afb22d0fe40cb9bbb5036407c8581d9f15d24b26273a",
+    "fields": "5116efe4690c8f16d88ae8a2e195834be7c5aa35daf9951e5a8c32cf88bc59aa",
+    "image_1": "87a3f7260fa5e0f6975bb38fe2dc711d3c93eab3d17c6c2d95cd89dbee04d339",
+    "image_1_sidecar": "bb9b18d946f1f5a06ca33237207bc546b9b18b32a8acf2afc4183921d2f18cf8"
+  },
+  "input_sha256_after": {
+    "report": "eca76f2b8a217c6c6b28afb22d0fe40cb9bbb5036407c8581d9f15d24b26273a",
+    "fields": "5116efe4690c8f16d88ae8a2e195834be7c5aa35daf9951e5a8c32cf88bc59aa",
+    "image_1": "87a3f7260fa5e0f6975bb38fe2dc711d3c93eab3d17c6c2d95cd89dbee04d339",
+    "image_1_sidecar": "bb9b18d946f1f5a06ca33237207bc546b9b18b32a8acf2afc4183921d2f18cf8"
+  },
+  "font": {
+    "family": "DejaVuSerif",
+    "regular": "DejaVuSerif",
+    "bold": "DejaVuSerif-Bold",
+    "italic": "DejaVuSerif-Italic",
+    "bold_italic": "DejaVuSerif-BoldItalic",
+    "times_new_roman": false,
+    "files": {
+      "regular": "DejaVuSerif.ttf",
+      "bold": "DejaVuSerif-Bold.ttf",
+      "italic": "DejaVuSerif-Italic.ttf",
+      "bold_italic": "DejaVuSerif-BoldItalic.ttf"
+    }
+  },
+  "raster_images": [
+    {
+      "image": "image_1",
+      "output_name": "image_1.png",
+      "output_sha256": "87a3f7260fa5e0f6975bb38fe2dc711d3c93eab3d17c6c2d95cd89dbee04d339",
+      "pixels": [
+        1890,
+        1170
+      ],
+      "input_metadata": {},
+      "output_metadata": {},
+      "metadata_scrubbed": true,
+      "declared_font_family": "DejaVu Serif",
+      "times_new_roman_declared": false,
+      "font_declaration_not_visual_proof": true,
+      "visual_acceptance": "PENDING"
+    }
+  ],
+  "docx": {
+    "paragraphs": 98,
+    "tables": 4,
+    "inline_images": 1,
+    "sections": [
+      {
+        "width_mm": 210.01,
+        "height_mm": 297.0,
+        "left_mm": 30.0,
+        "right_mm": 20.0,
+        "top_mm": 20.0,
+        "bottom_mm": 20.0
+      }
+    ],
+    "author": "",
+    "last_modified_by": "",
+    "metadata_scrubbed": true,
+    "times_new_roman_declared": true,
+    "body_style": {
+      "font_name": "Times New Roman",
+      "font_size_pt": 14.0,
+      "line_spacing": 1.5,
+      "first_line_indent_mm": 12.51
+    },
+    "toc_field_present": true,
+    "page_number_field_present": true,
+    "update_fields_on_open": true,
+    "pagination_verified": false,
+    "toc_field_update_required": true
+  },
+  "pdf": {
+    "pages": 26,
+    "blank_pages": [],
+    "out_of_media_box": [],
+    "body_footer_overlap_candidates": [],
+    "page_sizes": [
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ],
+      [
+        595.28,
+        841.89
+      ]
+    ],
+    "font_resources": [
+      "AAAAAA+DejaVuSerif",
+      "AAAAAA+DejaVuSerif-Bold",
+      "AAAAAA+DejaVuSerif-Italic",
+      "Helvetica"
+    ],
+    "fonts_used": [
+      "DejaVuSerif",
+      "DejaVuSerif-Bold",
+      "DejaVuSerif-Italic"
+    ],
+    "images": 1,
+    "rendered_pages": 26,
+    "render_scale": 2,
+    "contact_sheets": 7,
+    "metadata": {
+      "format": "PDF 1.4",
+      "title": "",
+      "author": "",
+      "subject": "",
+      "keywords": "",
+      "creator": "",
+      "producer": "",
+      "creationDate": "",
+      "modDate": "",
+      "trapped": "",
+      "encryption": null
+    },
+    "xml_metadata_present": false,
+    "toc_entries": [
+      [
+        1,
+        "Раздел 1. Общие сведения",
+        3
+      ],
+      [
+        2,
+        "1.1. Профессиональная характеристика",
+        3
+      ],
+      [
+        2,
+        "1.2. Нормативные и методические ориентиры",
+        3
+      ],
+      [
+        1,
+        "Раздел 2. Краткая характеристика медицинской организации",
+        4
+      ],
+      [
+        2,
+        "2.1. Инфраструктура и мощность",
+        4
+      ],
+      [
+        2,
+        "2.2. Структура и обслуживаемое население",
+        4
+      ],
+      [
+        2,
+        "2.3. Организационная и цифровая среда",
+        5
+      ],
+      [
+        1,
+        "Раздел 3. Сводные показатели и организация деятельности за 2023–2025 годы",
+        6
+      ],
+      [
+        2,
+        "3.1. Источник и сопоставимость данных",
+        6
+      ],
+      [
+        2,
+        "3.2. Анализ показателей за период",
+        12
+      ],
+      [
+        2,
+        "3.3. Организация профилактической работы и внутреннего контроля",
+        15
+      ],
+      [
+        2,
+        "3.4. Управление организацией и личный вклад",
+        18
+      ],
+      [
+        2,
+        "3.5. Методы и виды исследований в деятельности организации",
+        18
+      ],
+      [
+        1,
+        "Раздел 4. Профессиональный рост и научно-методическая работа",
+        19
+      ],
+      [
+        2,
+        "4.1. Научно-методическая работа и публикации",
+        19
+      ],
+      [
+        2,
+        "4.2. Национальные проекты и направления деятельности",
+        21
+      ],
+      [
+        1,
+        "Раздел 5. Заключение: выводы и предложения",
+        22
+      ],
+      [
+        2,
+        "Выводы по работе организации за 2023–2025 годы",
+        22
+      ],
+      [
+        2,
+        "Предложения по совершенствованию деятельности",
+        23
+      ]
+    ],
+    "toc_targets_missing": []
+  },
+  "pdf_required_text_missing": [],
+  "pdf_page_count_within_25_30_target": true,
+  "visual_review_status": "HUMAN_REVIEWED_ALL_26_RENDERED_PAGES_REPORTLAB_MOCKUP_ONLY_WORD_PAGINATION_UNVERIFIED",
+  "outputs": {
+    "docx": {
+      "name": "report_working.docx",
+      "sha256": "903d7c6f21c6744ebf7d8a53e48dbce400dc61efefe2477bfc208731af2dde05"
+    },
+    "pdf": {
+      "name": "report_layout_mockup.pdf",
+      "sha256": "5103a5afe1167aeb04359f880e25358fa9dd14c63cff43c1fe15a41b96375d87"
+    }
+  }
+}
